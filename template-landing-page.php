@@ -82,15 +82,15 @@ get_header();
 						</li>
 						<li>
 							<i class="bi bi-check-lg" aria-hidden="true"></i>
-							A simple weekly meal-prep system
+							A range of healthy carbohydrates (e.g. quinoa, brown rice, sweet potato and more)
 						</li>
 						<li>
 							<i class="bi bi-check-lg" aria-hidden="true"></i>
-							A variety of protein options (e.g. salmon, chicken, lean beef, eggs and plant-based choices)
+							Easy, mix-and-match meal ideas
 						</li>
 						<li>
 							<i class="bi bi-check-lg" aria-hidden="true"></i>
-							A variety of protein options (e.g. salmon, chicken, lean beef, eggs and plant-based choices)
+							Practical planning, storage and reheating tips
 						</li>
 					</ul>
 				</div>
