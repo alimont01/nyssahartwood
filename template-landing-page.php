@@ -17,7 +17,7 @@ get_header();
 		<div class="container z-top">
 			<div class="row flex-column-reverse flex-lg-row align-items-center">
 				<div class="col-lg-4 pt-4 text-center">
-					<img class="nyssa" src="<?php echo get_template_directory_uri(); ?>/assets/img/Nyssa.png" alt="Nyssa Hartwood">
+					<img class="nyssa-landing" src="<?php echo get_template_directory_uri(); ?>/assets/img/Nyssa.png" alt="Nyssa Hartwood">
 				</div>
 				<div class="col-lg-4 pb-4 pb-lg-5 text-center">
 					<p class="mt-0 mb-3 fw-bold text-green fs-4 d-none d-lg-block">FREE MEAL-PREP GUIDE</p>
@@ -39,23 +39,23 @@ get_header();
 		<img class="kitchen-bg" src="<?php echo get_template_directory_uri(); ?>/assets/img/kitchen-bg.jpg" alt="Nyssa Hartwood Free Book">
 	</section>
 
-	<section class="container-fluid light-green-bg py-4">
+	<section class="container-fluid light-green-bg py-4 icon-reveal">
 		<div class="container">
 			<div class="row text-center">
 				<div class="col-6 col-lg-3 mb-4 mb-lg-0 remove-br">
-					<img class="icon mb-3" src="<?php echo get_template_directory_uri(); ?>/assets/img/icon-1.png" alt="Nyssa Hartwood">
+					<img class="icon mb-3" src="<?php echo get_template_directory_uri(); ?>/assets/img/icon-1.png" alt="">
 					<p class="fs-5 mb-0">Plan once, <br> eat well all week</p>
 				</div>
 				<div class="col-6 col-lg-3 mb-4 mb-lg-0 remove-br">
-					<img class="icon mb-3" src="<?php echo get_template_directory_uri(); ?>/assets/img/icon-2.png" alt="Nyssa Hartwood">
+					<img class="icon mb-3" src="<?php echo get_template_directory_uri(); ?>/assets/img/icon-2.png" alt="">
 					<p class="fs-5 mb-0">A variety of <br> proteins & carbs</p>
 				</div>
 				<div class="col-6 col-lg-3 mb-4 mb-lg-0 remove-br">
-					<img class="icon mb-3" src="<?php echo get_template_directory_uri(); ?>/assets/img/icon-3.png" alt="Nyssa Hartwood">
+					<img class="icon mb-3" src="<?php echo get_template_directory_uri(); ?>/assets/img/icon-3.png" alt="">
 					<p class="fs-5 mb-0">Simple, practical <br> meal prep steps</p>
 				</div>
 				<div class="col-6 col-lg-3 mb-4 mb-lg-0 remove-br">
-					<img class="icon mb-3" src="<?php echo get_template_directory_uri(); ?>/assets/img/icon-4.png" alt="Nyssa Hartwood">
+					<img class="icon mb-3" src="<?php echo get_template_directory_uri(); ?>/assets/img/icon-4.png" alt="">
 					<p class="fs-5 mb-0">Nourishing, <br> anti-inflammatory recipes</p>
 				</div>
 			</div>
@@ -97,7 +97,7 @@ get_header();
 
 			</div>
 
-			<img class="leaf position-absolute top-0 end-0 z-top" src="<?php echo get_template_directory_uri(); ?>/assets/img/leafs.png" alt="Nyssa Hartwood Free Book">
+			<img class="leaf position-absolute top-0 end-0 z-top animate-entry" src="<?php echo get_template_directory_uri(); ?>/assets/img/leafs.png" alt="Nyssa Hartwood Free Book">
 		</div>
 	</section>
 
@@ -127,8 +127,8 @@ get_header();
 
 	<section class="container-fluid cream-bg">
 		<div class="container position-relative d-flex align-items-start justify-content-center">
-			<img class="lemon z-top mb-4" src="<?php echo get_template_directory_uri(); ?>/assets/img/lemon-landing-page.png" alt="Nyssa Hartwood Free Book">
-			<img class="garlic z-top" src="<?php echo get_template_directory_uri(); ?>/assets/img/garlic.png" alt="Nyssa Hartwood Free Book">
+			<img class="lemon z-top mb-4 animate-entry" src="<?php echo get_template_directory_uri(); ?>/assets/img/lemon-landing-page.png" alt="Nyssa Hartwood Free Book">
+			<img class="garlic z-top animate-entry" src="<?php echo get_template_directory_uri(); ?>/assets/img/garlic.png" alt="Nyssa Hartwood Free Book">
 		</div>
 	</section>
 
