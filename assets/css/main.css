@@ -15,6 +15,12 @@ h4, h5, h6, p, ul, ol {
   font-weight: 400;
   font-style: normal;
 }
+.script {
+  font-family: "Rochester", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
 @media (min-width: 1200px) {
   .h1, h1, .fs-1 {
     font-size: 3.8rem !important;
@@ -167,6 +173,10 @@ header .main-navigation li {
   padding-top: 190px;
   position: relative;
 }
+.hero-landing-page {
+  padding-top: 110px;
+  position: relative;
+}
 .text-image {
   object-fit: cover;
   height: 460px !important;
@@ -204,6 +214,9 @@ header .main-navigation li {
 .green-bg {
   background-color: #7F936E;
 }
+.light-green-bg {
+  background-color: #EDEDD4;
+}
 .blue-bg {
   background-color: #6F868C;
 }
@@ -221,6 +234,12 @@ header .main-navigation li {
 }
 .grey-bg {
   background-color: #efefef;
+}
+.text-green {
+  color: #22570D;
+}
+.text-light-green {
+  color: #EDEDD4;
 }
 .accordion-button:not(.collapsed) {
   background-color: #FDF5E4;
@@ -281,6 +300,9 @@ footer li {
 }
 .w-100 {
   height: auto;
+}
+.curves {
+  border-radius: 30px;
 }
 .recipe-categories a {
   background-color: #FFECBD;
@@ -506,9 +528,150 @@ body.mobile-menu-open #mobile-menu li:nth-child(8) { animation-delay: 0.91s; }
   margin-bottom: 20px;
 }
 
-/* Responsive styles */
-@media (max-width: 1399px) {
+.add-swoosh {
+    position: relative;
+    padding-bottom: 1.25rem;
+}
 
+.add-swoosh::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: min(40%, 180px);
+    height: 18px;
+    background: url("../img/underline.svg") center / contain no-repeat;
+    pointer-events: none;
+}
+.free-stamp {
+  background-color: #6e851f;
+  width: 140px;
+  height: 140px;
+  color: #fff;
+  text-align: center;
+  font-size: 28px;
+  line-height: 28px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  top: 10px;
+  left: -26px;
+  animation: free-stamp-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes free-stamp-pulse {
+    0%, 100% {
+        scale: 1;
+    }
+
+    50% {
+        scale: 1.06;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .free-stamp {
+        animation: none;
+    }
+}
+.icon {
+  width: auto;
+  height: 60px;
+}
+.tick-list {
+    list-style: none;
+    padding-inline-start: 0;
+    margin-block: 1rem 0;
+}
+
+.tick-list > li {
+    position: relative;
+    padding-inline-start: 3rem;
+}
+
+.tick-list > li + li {
+    margin-block-start: 0.65rem;
+}
+
+.tick-list > li > .bi {
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0;
+    color: #568020;
+    font-size: 1.75em;
+    line-height: 1;
+}
+
+.landing-page .nyssa {
+  width: 100%;
+}
+.landing-page .landing-book {
+  width: 100%;
+  max-width: 410px;
+}
+.landing-page .kitchen-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+.landing-page .lemon {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 300px;
+  translate: -100px -320px;
+}
+.landing-page .garlic {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 200px;
+  translate: 110px -350px;
+}
+.landing-page .light-green-bg .small {
+  display: none;
+}
+.landing-page .leaf {
+  width: 140px;
+}
+.paint-highlight {
+    position: relative;
+    isolation: isolate;
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+    padding: 0.35em 0.8em;
+    text-align: center;
+}
+
+.paint-highlight::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        radial-gradient(ellipse at 30% 35%, #EDEDD466, transparent 65%),
+        radial-gradient(ellipse at 76% 75%, #EDEDD455, transparent 70%),
+        linear-gradient(2deg, #EDEDD499, #EDEDD4a6 55%, #EDEDD466);
+
+    clip-path: polygon(5% 14%, 18% 7%, 42.1% 4.85%, 65% 5%, 88% 10%, 96% 18%, 95% 27%, 99% 36%, 98.42% 46.84%, 100% 56%, 97.21% 66.84%, 99% 75%, 92.17% 86.31%, 79% 93%, 53% 96%, 26% 95%, 8% 90%, 2.06% 72.55%, 5% 71%, -0.1% 59.47%, 3.47% 54.54%, 0% 49.6%, 3.00% 40.44%, 2% 23%);
+}
+/* Responsive styles */
+@media (max-width: 1538px) {
+  .landing-page .garlic {
+    translate: 0 -350px;
+  }
+}
+@media (max-width: 1399px) {
+  .landing-page h1 {
+    font-size: clamp(1.5rem, 4vw, 5.5rem) !important;
+  }
 }
 
 @media (max-width: 1199px) {
@@ -542,6 +705,28 @@ body.mobile-menu-open #mobile-menu li:nth-child(8) { animation-delay: 0.91s; }
   }
   .sign-post .wp-post-image {
     height: 300px !important;
+  }
+  .landing-page .nyssa {
+    max-width: 350px;
+  }
+  .landing-page .lemon,
+  .landing-page .garlic {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 50%;
+    max-width: 200px;
+    translate: 0 0;
+  }
+  .landing-page .kitchen-bg {
+    top: auto;
+    bottom: 0;
+    height:auto;
+    width: 100%;
+  }
+  .free-stamp {
+    left: auto;
+    right: 80px;
   }
 }
 
@@ -578,6 +763,19 @@ body.mobile-menu-open #mobile-menu li:nth-child(8) { animation-delay: 0.91s; }
     width: 90%;
     margin-left: 5%;
   }
+  .free-stamp {
+    width: 110px;
+    height: 110px;
+    font-size: 19px;
+    line-height: 20px;
+    top: -40px;
+    left: auto;
+    right: 0;
+  }
+  .landing-page h1 {
+    font-size: clamp(1.5rem, 12vw, 5.5rem) !important;
+  }
+  
 }
 
 @media (max-width: 575px) {
@@ -597,4 +795,5 @@ body.mobile-menu-open #mobile-menu li:nth-child(8) { animation-delay: 0.91s; }
   .sign-post .wp-post-image {
     height: 260px !important;
   }
+
 }

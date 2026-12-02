@@ -4,7 +4,7 @@ $thumb = wp_get_attachment_image_src( get_post_thumbnail_id($post->ID), 'full' )
 ?>
 
 <?php if ( has_post_thumbnail() ) : ?>
-	<header class="container-fluid hero-hp cream-bg position-relative">
+	<div class="container-fluid hero-hp cream-bg position-relative">
 		<div class="container pb-5">
 			<div class="row justify-content-end">
 				<div class="col-md-6 ps-md-4 ps-lg-5">
@@ -28,9 +28,9 @@ $thumb = wp_get_attachment_image_src( get_post_thumbnail_id($post->ID), 'full' )
 		<div class="w-50 h-100 position-absolute start-0 top-0">
 			<img class="position-absolute top-0 start-0 feat-img" src="<?php echo $thumb['0'];?>" alt="Shop Nyssa Hartwood  Anti-Inflammatory Healing Meal">
 		</div>
-	</header>
+	</div>
 <?php else: ?> 
-	<header class="container-fluid hero cream-bg">
+	<div class="container-fluid hero cream-bg">
 		<div class="container pb-5">
 			<div class="row justify-content-center">
 				<div class="col-lg-7 text-center">
@@ -45,5 +45,5 @@ $thumb = wp_get_attachment_image_src( get_post_thumbnail_id($post->ID), 'full' )
 				</div>
 			</div>
 		</div>
-	</header>
+	</div>
 <?php endif; ?> 
